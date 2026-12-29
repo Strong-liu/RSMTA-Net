@@ -6,9 +6,9 @@
       "workspace_source": "RSMTA/RSMTA-MI/sta.py",
       "source_bytes": 23367,
       "source_sha256": "bb86e3cd8f8e4096048fc37e4b47fe247968cb6d9cad95abf60b55ad67f618fc",
-      "release_bytes": 23367,
-      "release_sha256": "bb86e3cd8f8e4096048fc37e4b47fe247968cb6d9cad95abf60b55ad67f618fc",
-      "copy_mode": "byte-identical"
+      "release_bytes": 23372,
+      "release_sha256": "453c00af0fddfbda12b0af66f4be65a43beb3a78e46dc1c60f8781eec24c2d81",
+      "copy_mode": "modified"
     },
     {
       "release_path": "RSMTA-MI/run_sta_net.py",
@@ -24,9 +24,9 @@
       "workspace_source": "RSMTA/RSMTA-MA/sta.py",
       "source_bytes": 23440,
       "source_sha256": "0a67dac92f518e1847c0a0e9ff6b2c9d32c85f576571c2a6d3bf1abfbf3746a2",
-      "release_bytes": 23440,
-      "release_sha256": "0a67dac92f518e1847c0a0e9ff6b2c9d32c85f576571c2a6d3bf1abfbf3746a2",
-      "copy_mode": "byte-identical"
+      "release_bytes": 23447,
+      "release_sha256": "6708cb0cd48b0b97354e6677c2ee3131f4809fb0e4af53df4688ae706067cac2",
+      "copy_mode": "modified"
     },
     {
       "release_path": "RSMTA-MA/run_sta_net.py",
@@ -42,9 +42,9 @@
       "workspace_source": "RSMTA/RSMTA-WG/sta.py",
       "source_bytes": 22841,
       "source_sha256": "3325f427c60af76e51830b056f5880c9d51d0033bc42a0de3db5bf662a94578f",
-      "release_bytes": 22841,
-      "release_sha256": "3325f427c60af76e51830b056f5880c9d51d0033bc42a0de3db5bf662a94578f",
-      "copy_mode": "byte-identical"
+      "release_bytes": 22848,
+      "release_sha256": "aac71f231385e4eb0e95a70ac117a84af4ba42bdbbbea0ebec822c3b5aa20214",
+      "copy_mode": "modified"
     },
     {
       "release_path": "RSMTA-WG/run_sta_net.py",
@@ -54,6 +54,6 @@
       "release_bytes": 9485,
       "release_sha256": "f79d8e7e2422d1301cad7b665226fd8e013c308f129ff334f9f3820c5af38263",
       "copy_mode": "byte-identical"
-    },
+    }
   ]
 }
