@@ -53,7 +53,6 @@ figures/                        Architecture and receptive-field figures used in
 RSMTA-MI/
   sta.py                         Model definition; factory: sta_net()
   run_sta_net.py                 MI training and evaluation
-  run_time_window_accuracy.py    Optional MI time-window experiment
 RSMTA-MA/
   sta.py
   run_sta_net.py
@@ -132,8 +131,6 @@ The outer evaluation holds out one session of the same participant. MI/MA use ex
 Training uses two stages, with epoch limits of 300 and 200. The second stage continues the same model and optimizer on all development-session data, including the validation subset, while retaining validation monitoring and early stopping. Consult each task's callbacks for its exact patience and scheduling settings. MI/MA set Python, NumPy, and TensorFlow seeds to 42; WG fixes the validation sampling seed but does not set an equivalent TensorFlow model seed.
 
 Evaluation CSVs and confusion-matrix figures are saved to the paths defined in each script. The final fused prediction is `class_output`; `eeg_output` is the auxiliary EEG prediction. The model factory keeps its historical function name `sta_net()`.
-
-The optional MI script `run_time_window_accuracy.py` launches a separate training experiment and writes its own time-window results. It removes its previous time-window CSV at startup; use it only when rerunning that experiment intentionally.
 
 ## Related work
 
