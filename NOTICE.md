@@ -1,6 +1,6 @@
 # Source provenance
 
-This snapshot contains the author-supplied RSMTA-Net implementations for MI, MA, and WG. Model and training files are copied without changes. Absolute paths and subject-selection settings are retained.
+This snapshot contains the author-supplied RSMTA-Net implementations for MI, MA, and WG. The three training files are byte-identical to the original source snapshot. The three model files include the subsequent RFB-to-SRFB naming update ([commit 6041390](https://github.com/Strong-liu/RSMTA-Net/commit/6041390fb6b4700e05c66a6afb2a37059a204716)) and are therefore not byte-identical to that snapshot. Absolute paths and subject-selection settings are retained.
 
 | Release path | Local source directory |
 | --- | --- |
@@ -8,7 +8,7 @@ This snapshot contains the author-supplied RSMTA-Net implementations for MI, MA,
 | `RSMTA-MA/sta.py`, `RSMTA-MA/run_sta_net.py` | `RSMTA/RSMTA-MA/` |
 | `RSMTA-WG/sta.py`, `RSMTA-WG/run_sta_net.py` | `RSMTA/RSMTA-WG/` |
 
-`SOURCE_MANIFEST.json` records the exact source path and both original and release SHA-256 checksums for each copied source or dependency file. The root README, dependency lists, ignore rules, and this notice were added for this release.
+`SOURCE_MANIFEST.json` records the exact source paths and the original snapshot and current release file sizes and SHA-256 checksums for the six listed Python files. The `copy_mode` field indicates whether the current release file is byte-identical to the recorded original or has been modified. The original snapshot metadata is retained. The root README, dependency lists, ignore rules, and this notice were added for this release.
 
 Data-preprocessing sources and their dependency files are intentionally not distributed in this repository. They are available from the author on request.
 
